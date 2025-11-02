@@ -5,7 +5,7 @@ In the future, people are segregated from a group of people living underground i
 peacefully living in settlements.
 
 
-![Fallout TV Series Poster](<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/4c91073f-208f-43c0-96e3-573919ab8354" />)
+![2548663-fallout-tv-key-visual](https://github.com/user-attachments/assets/302c7d3e-0bdf-4a06-b772-f7b475cec71d)
 
 
-I have picked fallout as my favorite since i am a big fallout fan even though struggling with fallout 1 game mechanics.
+I have picked fallout as my favorite since i am a big fallout fan even though i am struggling with fallout 1 game mechanics.
